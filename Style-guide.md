@@ -20,10 +20,25 @@ De logo's verschillen heel erg van elkaar. Vaak zie je dat er of een blauwe kleu
 
 # Kleuren
 ## Primair
+Rood
+
+Blauw
 
 ## Secundair
+Roze
+
+Geel
+
+Oranje
 
 # Fonts
+Roboto
+
+Opensans
+
 
 # Visuals
+## Icons
+
+## Fotografie
 
