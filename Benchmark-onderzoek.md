@@ -31,7 +31,8 @@
 * Account in- of aanvullen met informatie.
 * Instellen van filter opties (welke mensen wil je wel of niet zien).
 * Berichten versturen en ontvangen / chatten.
-* Foto's versturen en ontvangen.
+* Foto's/video's versturen en ontvangen.
+* Het delen van muziek via bv spotify.
 * Videobellen.
 * Blokkeren van accounts.
 * Rapporteren van accounts.
