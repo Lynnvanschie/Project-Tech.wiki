@@ -20,22 +20,15 @@ De logo's verschillen heel erg van elkaar. Vaak zie je dat er of een blauwe kleu
 
 # Kleuren
 ## Primair
-Rood
-
-Blauw
+Felroze: #FC1D6C  
+Blauw: #0086B3
 
 ## Secundair
-Roze
-
-Geel
-
-Oranje
+Rood: #DA291C  
+Geel: #FFC629
 
 # Fonts
-Roboto
-
-Opensans
-
+Bijna alle apps gebruiken een sans-serif lettertype. Zoals: Roboto, Opensans en Helvetica.
 
 # Visuals
 ## Icons
