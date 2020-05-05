@@ -14,10 +14,10 @@
 ## User search
 * Man opzoek naar vrouwen
 * Man opzoek naar mannnen
-* Man opzoek naar mannen en vrouwen
+* Man opzoek naar mannen of vrouwen
 * Vrouw opzoek naar vrouwen
 * Vrouw opzoek naar mannen
-* Vrouw opzoek naar mannen en vrouwen
+* Vrouw opzoek naar mannen of vrouwen
 * Mensen in de buurt
 
 ## User actions
@@ -32,3 +32,14 @@
 * Liken
 * Poken 
 * Spelen van minigames
+
+## Onderzochte dating apps
+* [E-matching](https://www.e-matching.nl/)
+* [Tinder](http://www.tinder.com/)
+* [Inner circle](http://www.theinnercircle.co/)
+* [Happn](www.happn.com/en)
+* [Lexa](http://www.lexa.nl/)
+* [Our time](www.ourtime.nl)
+* [Pepper](http://www.pepper.nl/)
+* [Victoria Milan](http://www.victoriamilan.nl/)
+
