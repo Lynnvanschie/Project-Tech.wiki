@@ -1,4 +1,5 @@
 # Benchmark
+In dit benchmark onderzoek heb ik gekeken naar een aantal dating apps om inzicht te krijgen in dating apps.
 
 ## User intentions
 * Het vinden van een date.
