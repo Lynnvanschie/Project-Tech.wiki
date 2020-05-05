@@ -54,7 +54,7 @@ In dit benchmark onderzoek heb ik gekeken naar een aantal dating apps om inzicht
 * [E-matching](https://www.e-matching.nl/)
 * [Tinder](http://www.tinder.com/)
 * [Inner circle](http://www.theinnercircle.co/)
-* [Happn](www.happn.com/en)
+* [Happn](https://www.happn.com/)
 * [Lexa](http://www.lexa.nl/)
 * [Our time](www.ourtime.nl)
 * [Pepper](http://www.pepper.nl/)
