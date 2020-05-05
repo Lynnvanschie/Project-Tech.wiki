@@ -40,11 +40,13 @@
 
 ## Playful user interactions
 * Liken.
+* Superlikes.
 * Poken.
 * Spelen van minigames.
 * Matching doomiddel van een kenningmakingsspel.
 * Een digitaal 'cadeautje' sturen ipv een like. (Badoo)
 * Foto's zijn wazig en worden steeds scherper hoe meer je met elkaar chat (Paiq).
+* Conversation prompts als ijsbreker om een leuk gesprek te beginnen.
 
 ## Onderzochte dating apps / bronnen
 * [E-matching](https://www.e-matching.nl/)
@@ -59,6 +61,6 @@
 * [Badoo](https://badoo.com/nl/)
 * [Bumble](https://bumble.com/nl/)
 * [Paiq](https://paiq.nl/)
-* [HER](https://weareher.com/)
+* [HER](https://weareher.com/). 
 
-* Artikel: [Top 17 beste dating apps](https://www.datingsitekeuze.nl/blog/beste-dating-apps/)
+Artikel: [Top 17 beste dating apps](https://www.datingsitekeuze.nl/blog/beste-dating-apps/)
