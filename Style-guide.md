@@ -33,5 +33,10 @@ Bijna alle apps gebruiken een sans-serif lettertype. Zoals: Roboto, Opensans en 
 # Visuals
 ## Icons
 
+## Visuals
+Er wordt veel gewerkt met knoppen met afgeronde hoeken. [Tinder](https://tinder.com/) gebruikt deze op zijn homepagina. Maar ook [Happn](https://www.happn.com/en/), [Lexa](lexa.nl), [HER](https://weareher.com/) en andere apps gebruiken deze afgeronde hoeken.  
+
+![test](https://drive.google.com/drive/u/0/my-drive)
+
 ## Fotografie
 
