@@ -4,4 +4,5 @@
 ### Front end
 [Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
 [Javascript en de browser (Ch-13)](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
-[Document Object Model (Ch-14)](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-14-The-Document-Object-Model)
+[Document Object Model (Ch-14)](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-14-The-Document-Object-Model)  
+[Exercise: Elements by Tagname](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Elements-by-Tagname)
