@@ -39,4 +39,57 @@ Om één specifieke node te vinden kan je het een id geven en `document.getEleme
 Bijna alles van de DOM structuur kan veranderd worden. De vorm van de boom kan aangepast worden door parent-child relaties te veranderen. Nodes hebben een `remove` method om ze te verwijderen van hun huidige parent node. Om een child node toe te voegen aan een element node kan je `appendChild` gebruiken die een child toevoegt aan het einde van de lijst van children. `insertBefore` voegt de node gegeven in het eerste argument toe voor de node gegeven als tweede argument. De `replaceChild` method wordt gebruikt om een child node te vervangen met een ander.
 
 ## Aanmaken van nodes
+Text nodes worden aangemaakt met het `document.createTextNode` method. Met een gegeven string maakt deze een text node dat we in een document kunnen toevoegen.
+
+Als je element nodes wil aanmaken kan je de `document.createElement` method gebruiken. Deze method neem een tag name en returns een nieuwe lege node van het gegeven type.
+
+## Attributes
+In HTML kan je attributes op elke node instellen. Als je je eigen attribute namen verzint zijn deze niet aanwezig als properties op de element node. Dan moet je de `getAttribute` en `setAttribute` methods gebruiken om met ze te werken.
+
+```html
+<p data-classified="secret">The launch code is 00000000.</p>
+<p data-classified="unclassified">I have two feet.</p>
+
+<script>
+  let paras = document.body.getElementsByTagName("p");
+  for (let para of Array.from(paras)) {
+    if (para.getAttribute("data-classified") == "secret") {
+      para.remove();
+    }
+  }
+</script>
+```
+
+## Layout
+Verschillende elementen hebben verschillende layouts. `<p>` en `<h1>` nemen een heel blok in beslag, dit noemen we blok elementen. Maar `<a>` en `<strong>` liggen in dezelfde line als de tekst om hun heen, dit noemen we inline elementen. 
+
+De grootte en positie van een element is toegankelijk vanuit JavaScript. De `offsetWidth` en `offsetHeight` properties geven de ruimte die het element inneemt in pixels. Vergelijkbaar geven `clientWidth` and `clientHeight` je de grootte van de ruimte binnen het element. 
+
+De meest effectieve manier om de precieze positie van een element op het scherm te vinden is de `getBoundingClientRect` method. Deze return een object met `top`, `bottom`, `left`, and `right` properties. 
+
+## Styling
+Je kan style attributes toevoegen aan je HTML. Deze kunnen een of meer declaraties bevatten. JavaScript code kan de style van een element direct manipuleren via de `style` property. 
+
+```html
+<p id="para" style="color: purple">
+  Nice text
+</p>
+
+<script>
+  let para = document.getElementById("para");
+  console.log(para.style.color);
+  para.style.color = "magenta";
+</script>
+```
+
+Sommige style property namen bevatten een koppelteken, zoals `font-family`. De namen in het style object voor dat soort properties hebben geen koppelteken en de letters na het koppelteken worden hoofdletters: `style.fontFamily`.
+
+## Query selectors
+De `querySelectorAll` method neemt een selector string en returns een NodeLost met alle elementen die matchen. Het object returned is niet live. Het verandert dus niet als je het document aanpast. 
+
+De `querySelector` method werkt op een vergelijkbare wijze. Deze is handig als je een specifiek los element wil aanroepen. Hij returns alleen het eerste element dat matches. Of null als geen elementen matchen.
+
+## Positioning and animating
+De `position` style property beïnvloed de layout sterk. De default value is `static`: het element zit op zijn normale plek in het document. Bij `relative` neemt het element nog steeds ruimte in, in het document maar de `top` en `left` style properties kunnen gebruikt worden om het element te verplaatsen relatief tot zijn normale plek. Bij `absolute` wordt het element uit de normale flow van het document gehaald waardoor het met andere elementen kan overlappen. 
+
 
