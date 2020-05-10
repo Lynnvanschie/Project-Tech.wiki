@@ -19,5 +19,8 @@ Machines die verbonden zijn met het internet krijgen een **IP-adres*. Dit is een
 **Hypertext Markup Language** is een document format dat gebruikt wordt voor webpagina's. Een HTML document bevat tekst en tags om structuur aan te brengen. Het document begint met `<!doctype html>`. Hierdoor weet de browser om de pagina te interpreteren als moderne HTML. In de head van de HTML staat informatie over het document, in de body staat het document zelf. HTML is parsed op een error-tolerant manier. Als er tags niet aanwezig zijn reconstrueert de browser de zelf.
 
 ## HTML en JavaScript
+De HTML tag `<script>` kan er een stuk JavaScript in een document toegevoegd worden. Met het `src` attribute kunnen er externe JavaScript bestanden gelinkt worden.
 
+## In de sandbox
+Programma's van het internet uitvoeren kan gevaarlijk zijn. Niet iedereen op het internet bedoeld goed. Je computer kan geïnfecteerd raken met virussen of gehackt worden. **Sandboxing** is het isoleren van een programmeeromgeving. De programma's die je erin runt kunnen niet buiten die omgeving komen.
 
