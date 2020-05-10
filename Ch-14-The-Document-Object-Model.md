@@ -90,6 +90,4 @@ De `querySelectorAll` method neemt een selector string en returns een NodeLost m
 De `querySelector` method werkt op een vergelijkbare wijze. Deze is handig als je een specifiek los element wil aanroepen. Hij returns alleen het eerste element dat matches. Of null als geen elementen matchen.
 
 ## Positioning and animating
-De `position` style property beïnvloed de layout sterk. De default value is `static`: het element zit op zijn normale plek in het document. Bij `relative` neemt het element nog steeds ruimte in, in het document maar de `top` en `left` style properties kunnen gebruikt worden om het element te verplaatsen relatief tot zijn normale plek. Bij `absolute` wordt het element uit de normale flow van het document gehaald waardoor het met andere elementen kan overlappen. 
-
-
+De `position` style property beïnvloed de layout sterk. De default value is `static`: het element zit op zijn normale plek in het document. Bij `relative` neemt het element nog steeds ruimte in, in het document maar de `top` en `left` style properties kunnen gebruikt worden om het element te verplaatsen relatief tot zijn normale plek. Bij `absolute` wordt het element uit de normale flow van het document gehaald waardoor het met andere elementen kan overlappen. Hiermee kan je animaties maken.
