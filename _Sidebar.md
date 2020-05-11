@@ -1,8 +1,12 @@
 ### Project Tech
 [Benchmark onderzoek](https://github.com/Lynnvanschie/Project-Tech/wiki/Benchmark-onderzoek)  
-[Style guide](https://github.com/Lynnvanschie/Project-Tech/wiki/Style-guide)
+[Style guide](https://github.com/Lynnvanschie/Project-Tech/wiki/Style-guide)  
+[Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)
+
 ### Front end
-[Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
-[Javascript en de browser (Ch-13)](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
-[Document Object Model (Ch-14)](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-14-The-Document-Object-Model)  
+[Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement) 
+ 
+**Theorie**  
+[Javascript en de browser](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
+[Document Object Model](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-14-The-Document-Object-Model)  
 [Exercise: Elements by Tagname](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Elements-by-Tagname)
