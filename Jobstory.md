@@ -15,5 +15,5 @@ Wanneer ik een set filters heb ingesteld om mijn voorkeuren aan te geven, wil ik
 ![Artboard 1@4x-100](https://user-images.githubusercontent.com/55541778/81693501-4d20fc00-9460-11ea-80ea-6a20b9287e7a.jpg)
 ![Artboard 2@4x-100](https://user-images.githubusercontent.com/55541778/81693504-4e522900-9460-11ea-89dc-ff4e8cc16c7b.jpg)
 
-## Breakdown
-![breakdown](https://user-images.githubusercontent.com/55541778/81702018-0c7ab000-946b-11ea-9f34-ec7909358656.jpg)
+## Breakdown / codeplan
+![breakdown1](https://user-images.githubusercontent.com/55541778/81914300-69907600-95d1-11ea-852a-5c7f463c5cdd.jpg)
