@@ -50,6 +50,32 @@ De DOM node waar een key event vandaan komt is afhankelijk van het element dat f
 Er zijn verschillende manieren om naar dingen te wijzen op een scherm: een muis/trackpad en touchscreens. Deze geven verschillende soorten events.
 
 ### Mouse clicks
+Een muisknop indrukken geeft een `mousedown` event en loslaten een `mouseup` event. Deze kunnen plaatsvinden op DOM nodes die direct onder de muispointer zijn wanneer het event plaatsvindt. Een `click` event activeert op de meest specifieke node die het indrukken en loslaten meemaakt: als je de muis indrukt boven een paragraaf en loslaat boven een andere paragraaf, zal het event plaatsvinden op het element dat beide paragrafen bevat. Een `dblclick` event vindt plaats als er kort achter elkaar twee keer de muis wordt ingedrukt.
+
+Om precieze informatie te krijgen over de plaats waar een mouse event plaatsvindt kan je naar zijn `clientX` en `clientY` properties kijken. Die bevatten de coordinaten van het event, in pixels relatief tot de hoek links boven.
+
+### Mouse motion
+Elke keer als een muis beweegt wordt er een `mousemove` event geactiveerd. Dit event kan gebruikt worden om de positie van de muis te volgen. Dit is handig als je een mouse-dragging functionaliteit hebt.
+
+## Touch events
+Een touchscreen werkt anders dan een muis: er zijn geen meerdere knoppen, je kan niet een vinger tracken als het beweegt op een scherm, en je kan meerdere vingers tegelijkertijd gebruiken op een scherm.
+
+Mouse events gebruiken voor touch interactie werkt alleen in standaard gevallen. Als je een `click` handler toevoegt aan een knop, kunnen touch gebruikers hem nog steeds gebruiken. Maar `mousemove` kan je niet gebruiken.
+
+Er zijn specifieke event types die geactiveerd worden door toch interactie. `touchstart` registreert een aanraking van een vinger op het scherm. Als het beweegt wordt het `touchmove` event geactiveerd. En bij loslating wordt `touchend` geactiveerd. Omdat veel touchscreens meerdere vingers tegelijkertijd kunnen waarnemen, hebben deze events geen enkele set aan coördinaten. Event objects hebben een `touches` property: een array achtig object met zijn eigen `clientX`, `clientY`, `pageX`, and `pageY` properties. 
+
+## Scroll events
+Elke keer als er gescrold word op een element wordt er een `scroll` event geactiveerd. 
+
+## Focus events
+Als er een focus op een element staat wordt er een `focus` event geactiveerd. En wanneer hij de focus verliest een `blur` event. Deze twee events doen geen propagation. 
+
+## Load event
+Als een pagina stopt met laden wordt het `load` event geactiveerd op het window en de document body objects. 
+
+Elementen zoals afbeeldingen en script tags, die een extern bestand laden hebben ook een `load` event dat aangeeft dat de bestanden geladen zijn.
+
+Wanneer een pagina gesloten wordt of wanneer er naar een andere pagina genavigeerd word(bv door een link te volgen), wordt er een `beforeunload` event uitgevoerd. Dit is vooral om te voorkomen dat de gebruiker per ongeluk werk verliest door het document te sluiten.
 
 
 
