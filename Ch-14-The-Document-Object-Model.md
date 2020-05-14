@@ -44,7 +44,7 @@ Text nodes worden aangemaakt met het `document.createTextNode` method. Met een g
 Als je element nodes wil aanmaken kan je de `document.createElement` method gebruiken. Deze method neem een tag name en returns een nieuwe lege node van het gegeven type.
 
 ## Attributes
-In HTML kan je attributes op elke node instellen. Als je je eigen attribute namen verzint zijn deze niet aanwezig als properties op de element node. Dan moet je de `getAttribute` en `setAttribute` methods gebruiken om met ze te werken.
+In HTML kan je attributes op elke node instellen. Als je je eigen attribute namen verzint zijn deze niet aanwezig als properties op de element node. Dan moet je de `getAttribute` en `setAttribute` methods gebruiken om met ze te werken. Deze attributes geef je altijd de prefix `data-` aan mee.
 
 ```html
 <p data-classified="secret">The launch code is 00000000.</p>
