@@ -10,3 +10,4 @@
 [13 - Javascript en de browser](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
 [14 - Document Object Model](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-14-The-Document-Object-Model)  
 [Exercise: Elements by Tagname](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Elements-by-Tagname)
+[15 - Handling Events](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-15-Handling-Events)
