@@ -7,6 +7,6 @@
 [Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement) 
  
 **Theorie**  
-[Javascript en de browser](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
-[Document Object Model](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-14-The-Document-Object-Model)  
+[13 - Javascript en de browser](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
+[14 - Document Object Model](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-14-The-Document-Object-Model)  
 [Exercise: Elements by Tagname](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Elements-by-Tagname)
