@@ -27,5 +27,11 @@ Een browser maakt een request wanneer we een URL in de adresbar invoeren. Als he
 
 HTML paginas kunnen formulieren bevatten. Een gebruiker kan deze invullen en de informatie wordt naar de server gestuurd. Als je op de submit knop drukt wordt het formulier ingeleverd wat betekent dat de content in een HTTP request verpakt wordt en de browser navigeert naar het resultaat van dat request.
 
-Wanneer het formuliers method `GET` is wordt de informatie van het formulier
+Wanneer het formuliers method `GET` is, wordt de informatie van het formulier toegevoegd aan het einde van de action URL als een *query string*: `GET /example/message.html?name=Jean&message=Yes%3F HTTP/1.1`. HEt vraagteken geeft het einde van het pad gedeelte van de URL aan en het begin van de query. Het vraagteken wordt opgevolgd door de naam en value paren gescheiden door een`&`. 
+
+Sommige karakters moeten escaped worden in een query string. Een vraagteken wordt in een query %3F. Met `encodeURIComponent` en `decodeURIComponent` kunnen deze codes gecodeerd en ontcijfert worden.
+
+Als de method van een formulier `POST` is, zal het HTTP request de query string in de body van het request zetten in plaats van de URL.
+
+## Fetch
 
