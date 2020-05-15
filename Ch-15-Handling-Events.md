@@ -42,7 +42,7 @@ Modiefier keys zoals shift, contrall, alt en meta genereren key events net als n
 if (event.key == " " && event.ctrlKey) {
       console.log("Continuing!");
     }
-``
+```
 
 De DOM node waar een key event vandaan komt is afhankelijk van het element dat focus heeft wanneer de toets ingedrukt wordt. De meeste nodes kunnen geen focus hebben tenzij je de een `tabindex` attribuut meegeeft.
 
@@ -77,8 +77,19 @@ Elementen zoals afbeeldingen en script tags, die een extern bestand laden hebben
 
 Wanneer een pagina gesloten wordt of wanneer er naar een andere pagina genavigeerd word(bv door een link te volgen), wordt er een `beforeunload` event uitgevoerd. Dit is vooral om te voorkomen dat de gebruiker per ongeluk werk verliest door het document te sluiten.
 
+## Events and the event loop
+Browser events gedragen zich als andere asynchrone notifications, in de context van een event loop. Ze staan gepland om uitgevoerd te worden als het event plaatsvindt, maar moeten wachten tot de rest van het script is gerunt voordat ze een kans krijgen om uitgevoerd te worden. Dit betekent dat als er een loop aan het runnen is, dat elke interactie met de pagina vertraagt wordt totdat er tijd is om ze te verwerken.
 
+Voor gevallen dat je wel iets tijd-innemends wilt draaien op de achtergrond zonder dat de pagina vastloopt, bieden browsers iets aan dat **web workers** heet. Een worker is een JS process dat runt naast het main script, op zijn eigen tijdlijn.
 
+## Timers
+De `setTimeout` functie plant een andere functie die later moet worden aangeroepen na een gegeven aantal milliseconden.
 
+Soms moet je een functie die je gepland hebt annuleren. Dit kan je doen door de value returnt door `setTimeout` op te slaan en `clearTimeout` erop aan te roepen.
 
+De `cancelAnimationFrame` functie werkt hetzelfde als `clearTimeout`. Door het aan te roepen op een value dat gereturnt is door `requestAnimationFrame` zal het dat frame annuleren.
 
+Een vergelijkbare set functies zijn `setInterval` en `clearInterval`.  Deze worden gebruikt om timers in te stellen die elke X aantal milliseconden herhaald moeten worden.
+
+## Debouncing
+Sommige type events hebben de kans om snel achter elkaar geactiveerd te worden (zoals mousemove en scroll events). Als je dat soort events handled moet je er rekening mee houden dat je niet iets dat te veel tijd inneemt uitvoert. Als je dit wel moet doen kan je `setTimeout` gebruiken om ervoor te zorgen dat het event niet te vaak geactiveerd wordt. Dit noem je een event **debouncen**
