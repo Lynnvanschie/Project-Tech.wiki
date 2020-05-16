@@ -34,4 +34,28 @@ Sommige karakters moeten escaped worden in een query string. Een vraagteken word
 Als de method van een formulier `POST` is, zal het HTTP request de query string in de body van het request zetten in plaats van de URL.
 
 ## Fetch
+De interface waarmee de browser JS HTTP-verzoeken kan doen, is `fetch`. Door `fetch` aan te roepen wordt er een promise returned die wordt omgezet in een `Response` object. Hierin zit informatie over de response van de server, zoals de statuscode en headers. 
 
+Het eerst argument van `fetch` is de URL dat opgevraagd moet worden. Als die niet begint met een protocol naam wordt hij als relatief behandeld: het wordt geïnterpreteerd relatief tot het huidige document. Als het begint met een `/` wordt het huidige pad vervangen. Om de content van een response te krijgen kan je zijn `text` method gebruiken. 
+
+Standaard gebruikt `fetch` de `GET` method zonder een request body om zijn request te maken. Dit kan je anders configureren door een object mee te geven als tweede argument met extra opties. Om een body of headers toe te voegen kan je een `body` of `headers` optie meegeven/
+
+## Appreciating HTTP
+Als je een systeem bouwt waar communicatie tussen een JS programma in de browser en een programma op de servere moet plaatsvinden, zijn hier verschillende opties voor.
+
+**Remote procedure calls** is een model waar de communicatie een patroon volgt van normale function calls. Behalve dat de functie die runt op een andere machine. Als je die aan wilt roepen moet je een request indienen bij de server met de functie naam en argumenten. De response bevat de returned value. Een andere aanpak is om de communicatie te bouwen om het concept van de resources en HTTP methods.
+
+## Security and HTTPS
+Data dat over het internet gaat over een lange gevaarlijke route. Om op de plaats van bestemming te komen komt de data langs allerlei netwerken van verschillende bedrijven. Op elk moment langs die route kan de data bekeken of zelfs aangepast worden.
+
+Als het belangrijk is dat iets geheim blijft, zoals een wachtwoord, is HTTP niet genoeg. Het veilige HTTP protocol is HTTPS. HTTPS pakt HTTP verkeer in op een manier dat het lastiger is om te bekijken en aan te passen. Voordat er data uitgewisseld wordt, kijkt de client of de server zijn 'cryptographic certificate' heeft uitgegeven bij een 'certificate authority' die de browser herkent. Vervolgens wordt alle data versleuteld en verstuurt. 
+
+## Form fields
+Forms zijn ontworpen voor het pre-JS web om informatie die gebruikers invoeren te versturen in een HTTP request. Dit ontwerp gaat er vanuit dat interactie met een server altijd gebeurd door te navigeren naar een andere pagina.
+
+Maar de elementen zijn deel van de DOM, net als de rest van de pagina. En de DOM elementen die form fields representateren ondersteunen een aantal properties en events die niet aanwezig zijn op andere elementen. Dit maakt het mogelijk om aan de input fields met JS programma's nieuwe functionaliteiten toe te voegen. 
+
+Een webformulier bestaat uit een aantal input fields gegroepeerd in een `<form>` tag. De input hebben verschillende 
+stijlen van fields zoals checkboxen en dropdowns. Een textvak met meerdere regels heeft een eigen tag: `<textarea>` en de `<select>` tag wordt gebruikt om een field te maken waar de gebruiker uit meerdere opties kan kiezen.
+
+## Focus
