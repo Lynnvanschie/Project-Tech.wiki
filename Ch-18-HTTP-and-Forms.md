@@ -59,3 +59,49 @@ Een webformulier bestaat uit een aantal input fields gegroepeerd in een `<form>`
 stijlen van fields zoals checkboxen en dropdowns. Een textvak met meerdere regels heeft een eigen tag: `<textarea>` en de `<select>` tag wordt gebruikt om een field te maken waar de gebruiker uit meerdere opties kan kiezen.
 
 ## Focus
+Anders dan de meeste HTML elementen kunnen form fields wel keyboard focus krijgen. Als erop geklikt wordt of geactiveerd wordt op een andere manier worden ze het actieve element en kan het toetsenbord input geven. Je kan alleen in een tekstveld typen als het gefocust is. 
+
+We kunnen focus beheersen vanuit JS met de `focus` en `blur` methods. Deze methods geven een element focus of verwijderen deze juist. HTML heeft een `autofocus` attribuut.
+
+Browsers geven gebruikers de optie om de focus door het document te navigeren met de TAB toets. De volgorde waarin dit gebeurt kan aangepast worden met het `tabindex` attribuut. Je kan dit attribuut ook gebruiken om een HTML element die normaal gesproken geen focus heeft, een focus te geven. Een `tabindex` van -1 zorgt ervoor dat een element geskipt wordt.
+
+## Disabled fields
+Form fields kunnen uitgeschakeld worden met het `disabled` attribuut. Uitgeschakelde fields kunnen geen focus krijgen of verandert worden. Browsers geven ze een grijs en faded vorm. 
+
+## The form as a whole
+Als een field zich in een `<form>` element bevindt, heeft het DOM element een formulier property die terugverwijst naar het DOM-element van het formulier. Het `<form>` element heeft een `elements` property die een array achtige collectie van fields bezit. De `name` attribuut van een form field bepaald de manier waarop zijn waarde geïdentificeerd zal worden als het formulier ingeleverd wordt.
+
+Een knop met een `type` attribuut dat `submit` is, zal als hij ingedrukt wordt het formulier inleveren. Enter indrukken geeft hetzelfde effect. Normaal gesproken zal de browser navigeren naar de pagina in `action` attribuut van het formulier met een `GET` of `POST` request. Maar voordat dat gebeurd wordt het `'submit'` event geactiveerd.
+
+## Textfields
+`<textarea>` en `<input type="text/password">` delen dezelfde interface. De elementen hebben een `value` property dat te huidige content bevat in een string waarde. 
+
+De `selectionStart` en `selectionEnd` properties van text fields geven informatie over de cursor en selectie in de tekst. 
+
+## Checkboxes en radiobuttons
+Een checkbox field is een binaire toggle. De waarde kan eruit gehaald worden of veranderd door zijn `checked` property die een Boolean waarde bevat
+
+De `<label>` tag associeert een stuk van het document met een input field. Door ergens op het label te klikken activeer je het veld. 
+
+Een radiobutton lijkt op een checkbox, maar het is gelinkt met de andere radio buttons met dezelfde `name` attribuut zodat er maar een actief kan zijn.
+
+## Select fields
+Select fields lijken conceptueel op radio buttons: de gebruiker kan kiezen tussen een aantal opties. Een radio button geeft de layout control bij ons, de `<select>` tags vormgeving hangt af van de browser. Als je een select tag de `multiple` attribuut meegeeft kan je net als een checkbox meerdere opties activeren. 
+
+Elke `<option>` tag heeft een value gedefinieerd in het `value` attribuut. Als deze niet gegeven is zal de tekst in het element als value tellen. De `value` van een `<select>` element geeft de huidige geselecteerde optie aan. Dit betekend niet veel als het een `multiple` field is. 
+
+## File fields
+File fields zijn ontworpen om bestanden te uploaden van een gebruikers apparaat via een formulier. In moderne browsers geven ze ook de mogelijkheid om dit soort bestanden te lezen van JS programma's. Het field is een gatekeeper. HEt script kan niet beginnen met het lezen van privé bestanden op een gebruikers computer, maar als de gebruiker een bestand selecteert in een field, interpreteert de browser die actie als goedkeuren en kan het script het bestand lezen.
+
+De `files` property van een file field is een array-achtig object dat de gekozen elementen bevat. File fields ondersteunen een `multiple` attribuut, waardoor er meerdere bestanden tegelijkertijd geselecteerd kunnen worden.
+
+Objects in het `files` object hebben properties zoals `name` van het bestand, `size` in bytes, en `type` die het media type aangeeft.
+
+Een bestand lezen wordt gedaan door een `FileReader` object te maken, een `'load'` event handler ervoor te registreren en door zijn `readAsText` method aan te roepen. Als het loaden klaar is bevindt de inhoud van het bestand zich in de `result` property.  `FileReader` kan ook een `"error"` event activeren als het lezen van het bestand voor een reden niet goed gaat. 
+
+## Storing data client-side
+Simpele HTMl pagina's met een beetje JS kunnen een goed format zijn voor 'mini-applicaties'. Wanneer een applicatie zoals dat iets moet onthouden tussen sessies kan je geen JS-bindings gebruiken. Die worden weggegooid elke keer als de pagina afgesloten wordt. Je kan wel een server opzetten, die verbinden met het internet om daar informatie op te zetten.
+
+Het `localStorage` object kan gebruikt worden om informatie op te slaan op een manier dat het herladen van een pagina overleeft. Dit object staat het toe om string values op te slaan onder namen. Een value in `localStorage` blijft staan totdat het overschreven wordt, verwijderd wordt met `removeItem` of als de gebruiker zijn locale data verwijderd. 
+
+Sites van verschillende domeinen krijgen verschillende opslag compartimenten. Dat betekent dat data in `localStorage` door een gegeven website alleen gelezen kan worden door scripts van dezelfde site. Browsers geven wel een limiet aan de grootte van de data een site kan opslaan in `localStorage`. Dit zorgt ervoor dat de feature niet teveel ruimte opneemt. 
