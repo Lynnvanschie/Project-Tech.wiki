@@ -1,7 +1,7 @@
 ### Project Tech
 [Benchmark onderzoek](https://github.com/Lynnvanschie/Project-Tech/wiki/Benchmark-onderzoek)  
 [Style guide](https://github.com/Lynnvanschie/Project-Tech/wiki/Style-guide)  
-[Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)
+[Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)  
 [Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)
 
 ### Front end
