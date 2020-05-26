@@ -5,7 +5,8 @@
 [Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)
 
 ### Front end
-[Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement) 
+[Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
+[Looping](https://github.com/Lynnvanschie/Project-Tech/wiki/Looping)
  
 **Theorie**  
 [13 - Javascript en de browser](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
@@ -14,4 +15,3 @@
 [15 - Handling Events](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-15-Handling-Events)  
 [18 - HTTP and Forms](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-18-HTTP-and-Forms)  
 [Exercise: Mouse trail](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Mousetrail)  
-[Looping](https://github.com/Lynnvanschie/Project-Tech/wiki/Looping)
