@@ -13,4 +13,5 @@
 [Exercise: Elements by Tagname](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Elements-by-Tagname)  
 [15 - Handling Events](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-15-Handling-Events)  
 [18 - HTTP and Forms](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-18-HTTP-and-Forms)  
-[Exercise: Mouse trail](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Mousetrail)
+[Exercise: Mouse trail](https://github.com/Lynnvanschie/Project-Tech/wiki/Exercise-Mousetrail)  
+[Looping](https://github.com/Lynnvanschie/Project-Tech/wiki/Looping)
