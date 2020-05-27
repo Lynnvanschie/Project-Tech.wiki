@@ -76,3 +76,4 @@ Fun Fun Function. (2015). Higher-order functions - Part 1 of Functional Programm
 Bzadough, Y. (2019, 27 juni). A quick intro to Higher-Order Functions in JavaScript. Geraadpleegd op 27 mei 2020, van https://www.freecodecamp.org/news/a-quick-intro-to-higher-order-functions-in-javascript-1a014f89c6b/  
 Haverbeke, M. (z.d.). Higher-Order Functions :: Eloquent JavaScript. Geraadpleegd op 27 mei 2020, van https://eloquentjavascript.net/05_higher_order.html  
 Fun Fun Function. (2015b). Map - Part 2 of Functional Programming in JavaScript [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=bCqtb-Z5YGQ  
+Fun Fun Function. (2015c). Reduce basics - Part 3 of Functional Programming in JavaScript [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=Wl98eZpkp-c
