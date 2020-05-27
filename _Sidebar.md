@@ -1,9 +1,9 @@
 ### Project Tech
-[Benchmark onderzoek](https://github.com/Lynnvanschie/Project-Tech/wiki/Benchmark-onderzoek)  
-[Style guide](https://github.com/Lynnvanschie/Project-Tech/wiki/Style-guide)  
-[Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)  
-[Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)  
-[Linting](https://github.com/Lynnvanschie/Project-Tech/wiki/Linting)
+1. [Benchmark onderzoek](https://github.com/Lynnvanschie/Project-Tech/wiki/Benchmark-onderzoek)  
+2. [Style guide](https://github.com/Lynnvanschie/Project-Tech/wiki/Style-guide)  
+3. [Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)  
+4. [Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)  
+5. [Linting](https://github.com/Lynnvanschie/Project-Tech/wiki/Linting)
 
 ### Front end
 [Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
