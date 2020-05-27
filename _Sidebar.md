@@ -6,9 +6,9 @@
 5. [Linting](https://github.com/Lynnvanschie/Project-Tech/wiki/Linting)
 
 ### Front end
-[Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
-[Looping](https://github.com/Lynnvanschie/Project-Tech/wiki/Looping)  
-[Higher order functions](https://github.com/Lynnvanschie/Project-Tech/wiki/Higher-order-functions)
+1. [Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
+2. [Looping](https://github.com/Lynnvanschie/Project-Tech/wiki/Looping)  
+3. [Higher order functions](https://github.com/Lynnvanschie/Project-Tech/wiki/Higher-order-functions)
  
 **Theorie**  
 [13 - Javascript en de browser](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
