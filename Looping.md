@@ -1,10 +1,10 @@
 # Looping
 Loops kunnen gebruikt worden om een bepaalde actie een x aantal keer te herhalen. Er zijn verschillende soorten loops:
 * For loops
+* For...in loops
+* For...of loops
 * While loops
 * Do...while loops
-* For..in loops
-* For.. of loops
 * forEach loop
 
 ## For loop
@@ -63,11 +63,49 @@ for(key in gebruiker){
 Hij loopt door elke key van het object gebruiker, in dit geval voornaam en achternaam, en logt deze waarde naar de console.
 
 ## While loop
-Bij een while loop declareer je de index buiten de loop.
-
 ```javascript
+let i = 0;
 
+while(i < 10){
+  console.log(i);
+  i++;
+}
+```
+
+Bij een while loop declareer je de index buiten de loop. Na de code die je geschreven hebt moet je nog aangeven hoeveel je bij `i` wilt optellen, in dit geval 1. Als je geen increment expression toevoegt in deze loop wordt het een oneindige loop.  
+Ook in deze loop kan je de `break` condition gebruiken. Maar in deze loop is er ook een `continue` condition:
+```javascript
+let i = 0;
+
+while(i < 10){
+  i++;
+  if(i === 5) continue;
+  console.log(i);
+}
+```
+Continue stop de huidige loop en gaat verder met een tweede loop. In de console zullen de getallen 1,2,3,4,6,7,8 en 9 staan. Dus niet 5.
+
+## Do...while 
+```javascript
+let i = 0;
+do{
+  i++;
+  if(i === 5) continue;
+  console.log(i);
+} while(i < 10)
+```
+Dit werkt bijna hetzelfde als een while loop. De code in `do` wordt uitgevoerd `while` i kleiner is dan 10. Het verschil is dat het `do` statement altijd de eerste keer zal runnen. Hij kijkt naar de condition nadat de `do` statement is uitgevoerd. Dus als je zegt `while(i < 0)`, krijg je alsnog 1, in de console, omdat de loop een keer uitgevoerd wordt voordat de condition gecheckt wordt.
+
+## forEach
+forEach is een higher order array function. 
+```javascript
+const dieren = ['kat', 'hond', 'konijn', 'kip'];
+
+dieren.forEach(animal => {
+  console.log(animal;
+});
 ```
 
 ## Bronnen
-Programming with Mosh. (2018). JavaScript Loops [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=s9wW2PpJsmQ. 
+Programming with Mosh. (2018). JavaScript Loops [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=s9wW2PpJsmQ.  
+codeSTACKr. (2019). JavaScript Loops Made Easy [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=Kn06785pkJg
