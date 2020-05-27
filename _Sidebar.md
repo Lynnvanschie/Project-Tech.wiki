@@ -2,7 +2,8 @@
 [Benchmark onderzoek](https://github.com/Lynnvanschie/Project-Tech/wiki/Benchmark-onderzoek)  
 [Style guide](https://github.com/Lynnvanschie/Project-Tech/wiki/Style-guide)  
 [Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)  
-[Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)
+[Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)  
+[Linting](https://github.com/Lynnvanschie/Project-Tech/wiki/Linting)
 
 ### Front end
 [Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
