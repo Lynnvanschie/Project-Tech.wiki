@@ -94,18 +94,31 @@ do{
   console.log(i);
 } while(i < 10)
 ```
-Dit werkt bijna hetzelfde als een while loop. De code in `do` wordt uitgevoerd `while` i kleiner is dan 10. Het verschil is dat het `do` statement altijd de eerste keer zal runnen. Hij kijkt naar de condition nadat de `do` statement is uitgevoerd. Dus als je zegt `while(i < 0)`, krijg je alsnog 1, in de console, omdat de loop een keer uitgevoerd wordt voordat de condition gecheckt wordt.
+Dit werkt bijna hetzelfde als een while loop. De code in `do` wordt uitgevoerd `while` i kleiner is dan 10. Het verschil is dat het `do` statement altijd de eerste keer zal runnen, de code wordt uitgevoerd en als de condition waar is wordt hij nog een keer uitgevoerd. Dus als je zegt `while(i < 0)`, krijg je alsnog 1, in de console, omdat de loop een keer uitgevoerd wordt voordat de condition gecheckt wordt.
 
 ## forEach
-forEach is een higher order array function. 
+forEach is een higher order array function. forEach roept een callback functie aan die uitgevoerd wordt voor elk element in een array.
 ```javascript
 const dieren = ['kat', 'hond', 'konijn', 'kip'];
 
-dieren.forEach(animal => {
-  console.log(animal;
+dieren.forEach(dier => {
+  console.log(dier);
+});
+```
+De forEach method geeft de functie drie parameters mee: item, index en array. 
+
+Een andere notatie:
+```javascript
+const dieren = ['kat', 'hond', 'konijn', 'kip'];
+
+dieren.forEach(function output(item, index, array){
+  console.log(index, item);
 });
 ```
 
 ## Bronnen
+Loops and iteration. (2020, 30 januari). Geraadpleegd op 27 mei 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration  
 Programming with Mosh. (2018). JavaScript Loops [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=s9wW2PpJsmQ.  
-codeSTACKr. (2019). JavaScript Loops Made Easy [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=Kn06785pkJg
+codeSTACKr. (2019). JavaScript Loops Made Easy [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=Kn06785pkJg  
+Array.prototype.forEach(). (2020, 14 mei). Geraadpleegd op 27 mei 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach  
+Steve Griffith. (2016). JavaScript Array forEach Method [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=159EAISAxwg
