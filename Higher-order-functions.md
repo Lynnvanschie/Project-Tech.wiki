@@ -46,13 +46,31 @@ console.log(names)
 ```
 
 ## Reduce
-Reduce is maakt een value door een element uit een array te halen en deze te combineren met de huidige waarde
+Reduce is maakt een value door een element uit een array te halen en deze te combineren met de huidige waarde. Met reduce moet je behalve een functie ook een begin waarde meegeven. In dit geval is de begin waarde 0. Sum geeft deze begin waarde mee aan de functie.
 ```javascript
 var orders = [
 { amount: 250 },
+{ amount: 400 },
+{ amount: 100 },
+{ amount: 325 },
 ]
-```
 
+var totalAmount = orders.reduce(function(sum, order){
+  console.log('hello', sum, order)
+  return sum + order.amount
+}, 0)
+
+console.log(totalAmount)
+//Returns 1075
+```
+De eerste console.log returns:  
+`hello 0 {amount: 250}`  
+`hello 250 {amount: 400}`  
+`hello 650 {amount: 100}`  
+`hello 750 {amount: 325}`
+
+Zo kan je zien dat de sum in eerste instantie 0 is. Dan wordt het eerste element uit de array erbij opgeteld. In de tweede iteratie is de waarde van sum 250 waarbij dat het tweede element uit de array bij opgeteld worden. Enz.
+  
 ## Bronnen
 Fun Fun Function. (2015). Higher-order functions - Part 1 of Functional Programming in JavaScript [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=BMUiFMZr7vk  
 Bzadough, Y. (2019, 27 juni). A quick intro to Higher-Order Functions in JavaScript. Geraadpleegd op 27 mei 2020, van https://www.freecodecamp.org/news/a-quick-intro-to-higher-order-functions-in-javascript-1a014f89c6b/  
