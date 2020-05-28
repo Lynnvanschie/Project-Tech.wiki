@@ -4,6 +4,7 @@
 3. [Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)  
 4. [Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)  
 5. [Linting](https://github.com/Lynnvanschie/Project-Tech/wiki/Linting)
+6. [Requirements list](https://github.com/Lynnvanschie/Project-Tech/wiki/Requirements-list)
 
 ### Front end
 1. [Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
