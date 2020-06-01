@@ -6,7 +6,7 @@ Welkom bij mijn wiki voor blok Tech. In deze wiki heb ik al mijn onderzoek en al
 1. [Benchmark onderzoek](https://github.com/Lynnvanschie/Project-Tech/wiki/Benchmark-onderzoek)  
 2. [Style guide](https://github.com/Lynnvanschie/Project-Tech/wiki/Style-guide)  
 3. [Jobstory](https://github.com/Lynnvanschie/Project-Tech/wiki/Jobstory)  
-4. [Technical research (not finished)](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)  
+4. [Technical research](https://github.com/Lynnvanschie/Project-Tech/wiki/Technical-research)  
 5. [Linting](https://github.com/Lynnvanschie/Project-Tech/wiki/Linting)
 6. [Requirements list](https://github.com/Lynnvanschie/Project-Tech/wiki/Requirements-list)
 
