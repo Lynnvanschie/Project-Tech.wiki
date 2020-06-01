@@ -10,6 +10,12 @@ Verder heb ik body-parser geïnstalleerd. Met body-parser kan je informatie uit 
 
 Ook heb ik mongodb en dotenv geïnstalleerd. Met deze packages is het mogelijk om data die de gebruiker invoert op te slaan in een database, zodat je de data niet verliest als de pagina refreshed wordt. Dotenv is daarvoor belangrijk, omdat je met een database te maken hebt met gevoelige informatie als wachtwoorden. Met dotenv kan je deze wachtwoorden opslaan in variabelen in een .env bestand. Die variabelen kan je dan gebruiken in je code zonder dat je de gevoelige informatie weergeeft. 
 
+## Extensions
+Ik gebruik Atom als code editor. Om atom te configureren naar mijn wens heb ik een dark thema ingesteld. Ik vind het fijner om een donkere text editor te hebben en ik vind het kleur contrast met de code beter te zien in een donkere code editor. Verder heb ik een extensie geïnstalleerd dat file icons toevoegt voor mijn bestanden voor een visueel beeld bij de bestanden. Dit geeft meteen een goed beeld van de bestanden die aanwezig zijn in het project waarmee ik aan het werk ben.
+
+<img width="1440" alt="Screenshot 2020-06-01 at 10 47 35" src="https://user-images.githubusercontent.com/55541778/83392415-58c76900-a3f5-11ea-9825-553a4bcff762.png">
+
+
 ## Bronnen
 EJS. (z.d.). Geraadpleegd op 17 mei 2020, van https://ejs.co/  
 Handlebars. (z.d.). Geraadpleegd op 17 mei 2020, van https://handlebarsjs.com/  
