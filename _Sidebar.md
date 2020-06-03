@@ -10,6 +10,9 @@
 1. [Progressive Enhancement](https://github.com/Lynnvanschie/Project-Tech/wiki/Progressive-Enhancement)  
 2. [Looping](https://github.com/Lynnvanschie/Project-Tech/wiki/Looping)  
 3. [Higher order functions](https://github.com/Lynnvanschie/Project-Tech/wiki/Higher-order-functions)
+4. [Javascript prototyping]()
+5. [Hoisting]()
+6. [Closures](https://github.com/Lynnvanschie/Project-Tech/wiki/Closures)
  
 **Theorie**  
 [13 - Javascript en de browser](https://github.com/Lynnvanschie/Project-Tech/wiki/Ch-13-JavaScript-and-the-Browser)  
