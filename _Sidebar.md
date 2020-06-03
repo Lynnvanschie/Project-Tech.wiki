@@ -11,7 +11,7 @@
 2. [Looping](https://github.com/Lynnvanschie/Project-Tech/wiki/Looping)  
 3. [Higher order functions](https://github.com/Lynnvanschie/Project-Tech/wiki/Higher-order-functions)
 4. [Javascript prototyping]()
-5. [Hoisting]()
+5. [Hoisting](https://github.com/Lynnvanschie/Project-Tech/wiki/Hoisting)
 6. [Closures](https://github.com/Lynnvanschie/Project-Tech/wiki/Closures)
  
 **Theorie**  
