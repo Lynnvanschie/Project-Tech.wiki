@@ -36,3 +36,6 @@ function func1() {
     }
 }
 ```
+
+## Bronnen
+Fun Fun Function. (2015). Closures - Part 5 of Functional Programming in JavaScript [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=CQqwU2Ixu-U
